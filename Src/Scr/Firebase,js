@@ -1,0 +1,18 @@
+import { initializeApp } from "firebase/app";
+import { getAuth } from "firebase/auth";
+import { getFirestore } from "firebase/firestore";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyAH1U-zMKsvnTMb2CRysft7uMXADLMpEe4",
+  authDomain: "hello--labankk.firebaseapp.com",
+  projectId: "hello--labankk",
+  storageBucket: "hello--labankk.firebasestorage.app",
+  messagingSenderId: "757403424478",
+  appId: "1:757403424478:web:5fe9a30bf92c4d6c69944f",
+  measurementId: "G-DVKNY8MYN4"
+};
+
+const app = initializeApp(firebaseConfig);
+
+export const auth = getAuth(app);
+export const db = getFirestore(app);
